@@ -2,7 +2,7 @@
 
 This is the source code to accompany my talk on Microsoft .NET 11 with the Raspberry Pi.
 
-Tested on a Raspberry Pi 3B+ / Raspberry Pi Zero 2W, a Raspberry Pi 4 (and a Raspberry Pi 5 but with only limited functionality)!
+Tested on a Raspberry Pi Zero 2W and Raspberry Pi 4 (and a Raspberry Pi 5 but with only limited functionality)!
 
 Any Queries, contact me at;
 
