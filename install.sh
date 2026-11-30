@@ -9,7 +9,7 @@ echo -e "\e[1m----------------------------------------"
 echo ""
 echo -e "\e[1mPete Codes / PJG Creations 2026"
 echo ""
-echo -e "Latest update 04/01/2026"
+echo -e "Latest update 30/11/2026"
 echo ""
 
 echo -e "\e[0m"
