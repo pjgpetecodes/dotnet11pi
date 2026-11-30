@@ -123,8 +123,7 @@ echo -e "\e[1m        Getting .NET SDK $dotnetver"
 echo -e "\e[1m----------------------------------------"
 echo -e "\e[0m"
 
-[[ "$dotnetver" > "5" ]] && dotnettype="dotnet" || dotnettype="dotnet-core"
-downloadspage=$(wget -qO - https://dotnet.microsoft.com/download/$dotnettype/$dotnetver)
+downloadspage=$(wget -qO - https://dotnet.microsoft.com/en-us/download/dotnet/$dotnetver)
 
 detectArch
 
